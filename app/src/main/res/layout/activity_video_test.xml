@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_dark">
+    <ImageView android:id="@+id/videoFrame" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY"/>
+    <com.marcaai.app.ui.view.DetectionOverlayView android:id="@+id/videoOverlay" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <TextView android:id="@+id/tvVideoScore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16dp" android:text="0 / 0" android:textColor="@color/text_primary" android:textSize="28sp" android:textStyle="bold"/>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_margin="16dp" android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnChooseVideo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_choose_video"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnStartVideoTest" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:enabled="false" android:text="@string/btn_start_video_test"/>
+    </LinearLayout>
+</FrameLayout>

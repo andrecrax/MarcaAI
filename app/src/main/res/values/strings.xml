@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MarcaAI</string>
+    <string name="home_subtitle">Rastreamento inteligente de arremessos</string>
+    <string name="btn_record_session">Gravar Sessão</string>
+    <string name="btn_settings">Configurações</string>
+    <string name="btn_video_test">Testar com vídeo</string>
+    <string name="btn_choose_video">Escolher vídeo</string>
+    <string name="btn_start_video_test">Iniciar teste</string>
+    <string name="permission_camera_required">A permissão de câmera é necessária para gravar a sessão.</string>
+    <string name="settings_title">Configurações</string>
+    <string name="settings_subtitle">Ajuste a análise para o seu ambiente de treino.</string>
+    <string name="setting_shot_sensitivity">Aumentar sensibilidade de arremesso</string>
+    <string name="setting_shot_sensitivity_description">Detecta tentativas consecutivas com um intervalo menor. Pode registrar mais falsos positivos.</string>
+    <string name="setting_make_sensitivity">Aumentar sensibilidade de acerto</string>
+    <string name="setting_make_sensitivity_description">Aceita uma passagem mais ampla da bola pelo aro. Pode registrar mais acertos incorretos.</string>
+    <string name="setting_keep_videos">Manter vídeos gravados</string>
+    <string name="setting_keep_videos_description">Quando desativado, o vídeo é excluído após encerrar a sessão.</string>
+    <string name="setting_sound_effects">Efeitos sonoros</string>
+    <string name="setting_sound_effects_description">Toca um som específico ao registrar acerto ou erro no arremesso.</string>
+    <string name="calibration_hint_court">Arraste com 1 dedo • Pinça para escala e giro</string>
+    <string name="calibration_hint_fine_tune">Arraste os 4 cantos • Pinça ajusta escala e giro</string>
+    <string name="calibration_perspective_label">Perspectiva</string>
+    <string name="calibration_invalid">Quadrilátero inválido. Posicione os 4 cantos sem cruzar as linhas.</string>
+    <string name="btn_reset">Resetar</string>
+    <string name="btn_fine_tune">Ajuste fino</string>
+    <string name="btn_confirm">Confirmar</string>
+    <string name="btn_end_session">Encerrar</string>
+    <string name="hud_hint_toggle">Toque ou arraste</string>
+    <string name="model_loaded">Modelo IA carregado (best.tflite)</string>
+    <string name="model_missing">Modelo best.tflite não encontrado em assets/.</string>
+    <string name="summary_title">Resumo da Sessão</string>
+    <string name="no_session_found">Nenhuma sessão encontrada.</string>
+    <string name="stat_overall">Overall</string>
+    <string name="stat_ft">FT</string>
+    <string name="stat_3pt">3PT</string>
+    <string name="heatmap_title">Mapa de Zonas da Meia Quadra</string>
+    <string name="legend_zero">0 tent.</string>
+    <string name="legend_low">Baixo (&lt;40%)</string>
+    <string name="legend_high">Médio/Alto (≥40%)</string>
+    <string name="streaks_title">Longest Streaks</string>
+    <string name="btn_new_session">Nova Sessão</string>
+    <string name="btn_history">Ver Histórico</string>
+    <string name="history_title">Histórico de Sessões</string>
+    <string name="history_empty">Nenhuma sessão salva ainda.
+Finalize um treino para aparecer aqui.</string>
+    <string name="btn_clear_history">Limpar</string>
+    <string name="clear_history_title">Limpar histórico?</string>
+    <string name="clear_history_message">Todas as sessões salvas serão removidas permanentemente.</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="history_cleared">Histórico limpo.</string>
+    <string name="session_saved_toast">Sessão salva no histórico.</string>
+    <string name="btn_back">Voltar</string>
+</resources>
